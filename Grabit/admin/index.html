@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-sidebar">
+        <h2>Admin Panel</h2>
+        <ul>
+            <li class="active"><a href="#">Dashboard</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Orders</a></li>
+            <li><a href="#">Customers</a></li>
+            <li><a href="#">Reports</a></li>
+            <li><a href="../index.html">Logout</a></li>
+        </ul>
+    </div>
+    <div class="dashboard-main">
+        <header class="dashboard-header">
+            <h3>Welcome, Admin!</h3>
+        </header>
+        <div class="dashboard-cards">
+            <div class="card">
+                <h4>Total Sales</h4>
+                <p>$125,670</p>
+            </div>
+            <div class="card">
+                <h4>Total Orders</h4>
+                <p>1,280</p>
+            </div>
+            <div class="card">
+                <h4>New Customers</h4>
+                <p>350</p>
+            </div>
+        </div>
+        <div class="dashboard-content">
+            <h3>Recent Orders</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Status</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#1234</td>
+                        <td>John Doe</td>
+                        <td>Shipped</td>
+                        <td>$150.00</td>
+                    </tr>
+                     <tr>
+                        <td>#1235</td>
+                        <td>Jane Smith</td>
+                        <td>Processing</td>
+                        <td>$89.50</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
